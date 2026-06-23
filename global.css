@@ -1,0 +1,115 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
+@import "tailwindcss/utilities.css";
+@import "nativewind/theme";
+
+@theme {
+  --font-sans: "Poppins-Regular";
+  --font-display: "PlayfairDisplay-SemiBold";
+
+  --color-campus-indigo: #5b3bf6;
+  --color-market-blue: #4d8bff;
+  --color-growth-green: #21c16b;
+  --color-signal-amber: #ffc800;
+  --color-momentum-orange: #ff8a00;
+
+  --color-ink: #0d132b;
+  --color-state: #6b7280;
+  --color-border: #e5e7eb;
+  --color-surface: #f6f7fb;
+  --color-background: #ffffff;
+
+  --color-deep-background: #0b0d12;
+  --color-dark-surface-1: #151821;
+  --color-dark-surface-2: #1f2430;
+  --color-dark-text-primary: #f7f7fb;
+  --color-dark-text-secondary: #a6acb8;
+}
+
+@utility font-sans-semibold {
+  font-family: "Poppins-SemiBold";
+}
+
+@utility font-display-regular {
+  font-family: "PlayfairDisplay-Regular";
+}
+
+@utility tk-screen {
+  background-color: #f6f7fb;
+}
+
+@utility tk-section {
+  border-radius: 22px;
+  background-color: #ffffff;
+  border-width: 1px;
+  border-color: #e5e7eb;
+  box-shadow: 0 12px 30px rgba(13, 19, 43, 0.1);
+}
+
+@utility tk-card {
+  border-radius: 16px;
+  background-color: #ffffff;
+  border-width: 1px;
+  border-color: #e5e7eb;
+}
+
+@utility tk-card__dark {
+  border-radius: 16px;
+  background-color: #0b0d12;
+  border-width: 1px;
+  border-color: #1f2430;
+  box-shadow: 0 18px 34px rgba(0, 0, 0, 0.35);
+}
+
+@utility tk-button__primary {
+  border-radius: 12px;
+  background-color: #5b3bf6;
+  box-shadow: 0 8px 18px rgba(91, 59, 246, 0.28);
+}
+
+@utility tk-button__dark {
+  border-radius: 12px;
+  background-color: #0d132b;
+}
+
+@utility tk-button__outline {
+  border-radius: 12px;
+  background-color: #ffffff;
+  border-width: 1px;
+  border-color: #d8dce6;
+}
+
+@utility tk-progress__track {
+  height: 6px;
+  border-radius: 999px;
+  background-color: #d8dce6;
+  overflow: hidden;
+}
+
+@utility tk-progress__fill {
+  height: 6px;
+  border-radius: 999px;
+  background-color: #5b3bf6;
+}
+
+@utility tk-progress__success {
+  height: 6px;
+  border-radius: 999px;
+  background-color: #21c16b;
+}
+
+@utility tk-label {
+  font-family: "Poppins-SemiBold";
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #5b3bf6;
+}
+
+@utility tk-caption {
+  font-family: "Poppins-Regular";
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.4px;
+  color: #6b7280;
+}
